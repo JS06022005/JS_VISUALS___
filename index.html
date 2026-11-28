@@ -20,6 +20,24 @@ a:focus-visible{outline:3px solid var(--lantern);outline-offset:3px}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 24px;padding:20px 0}
 header .mark{font:500 16px var(--sans);text-decoration:none}
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px 24px;
+  margin:0 -24px;
+  padding:16px 24px;
+  background:rgba(11,18,32,.95);
+  backdrop-filter:blur(12px);
+}
+
+section[id]{
+  scroll-margin-top:100px;
+}
 nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
 nav a{text-decoration:none;color:var(--tide)}
 nav a:hover{color:var(--ink)}
