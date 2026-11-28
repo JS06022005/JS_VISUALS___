@@ -75,42 +75,15 @@ nav a:hover{color:var(--ink)}
 footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
 @media(max-width:760px){
   header{
-    top:8px;
-    gap:8px;
-    padding:10px 12px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    padding-top:8px;
   }
 
-  header .mark{
-    font-size:15px;
-  }
-
-  nav{
-    width:100%;
-    flex-wrap:nowrap;
-    gap:16px;
-    overflow-x:auto;
-    white-space:nowrap;
-    padding-bottom:2px;
-    scrollbar-width:none;
-    -webkit-overflow-scrolling:touch;
-  }
-
-  nav::-webkit-scrollbar{
-    display:none;
-  }
-
-  .hero,.about{
-    grid-template-columns:1fr;
-    gap:28px;
-  }
-
-  .hero{
-    padding-top:24px;
-  }
-
-  .hero figure{
-    aspect-ratio:4/3;
-  }
+  .hero,.about{grid-template-columns:1fr;gap:28px}
+  .hero{padding-top:24px}
+  .hero figure{aspect-ratio:4/3}
 }
 </style>
 </head>
