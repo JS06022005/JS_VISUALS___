@@ -22,37 +22,25 @@ header{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
 header .mark{font:500 16px var(--sans);text-decoration:none}
 header{
   position:sticky;
-  top:12px;
+  top:0;
   z-index:1000;
   display:flex;
   justify-content:space-between;
   align-items:center;
   flex-wrap:wrap;
   gap:8px 24px;
-  margin:0 -12px;
-  padding:14px 16px;
-  border:1px solid rgba(255,255,255,.25);
-  border-radius:18px;
-  background:rgba(255,255,255,.08);
-  -webkit-backdrop-filter:blur(30px) saturate(200%);
-  backdrop-filter:blur(30px) saturate(200%);
-  box-shadow:
-    0 8px 32px rgba(0,0,0,.2),
-    inset 0 1px 0 rgba(255,255,255,.2);
+  margin:0 -24px;
+  padding:14px 24px;
+  border:0;
+  border-radius:0;
+  background:rgba(0,0,0,.08);
+  backdrop-filter:blur(24px) saturate(180%);
+  -webkit-backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:none;
 }
 
 header::before{
-  content:"";
-  position:absolute;
-  inset:0;
-  border-radius:inherit;
-  background:linear-gradient(
-    135deg,
-    rgba(255,255,255,.12),
-    transparent 45%,
-    rgba(255,255,255,.03)
-  );
-  pointer-events:none;
+  display:none;
 }
 
 section[id]{
@@ -284,8 +272,8 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
   </section>
 
   <section class="contact" id="contact">
-    <a class="btn main" href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener">Follow on Instagram</a>
-    <a class="btn" href="mailto:you@example.com">Send an email</a>
+    <a class="btn main" href="https://www.instagram.com/js_visuals___?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Follow on Instagram</a>
+    <a class="btn" href="mailto:jayadeepsahu8@gmail.com">Send an email</a>
   </section>
 
   <footer>© 2026 Jayadeep Sahu. All photographs are my own; please ask before using them.</footer>
