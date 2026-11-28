@@ -30,9 +30,14 @@ nav a:hover{color:var(--ink)}
 .hero img{width:100%;height:100%;object-fit:cover;display:block}
 .series{padding:56px 0 24px}
 .series h2{font:400 clamp(34px,5vw,52px)/1.05 var(--serif)}
+.best .grid{columns:2 340px;column-gap:20px}
 .series .note{margin:10px 0 28px;max-width:52ch;color:var(--tide)}
 .grid{columns:3 280px;column-gap:16px}
-.grid figure{break-inside:avoid;margin-bottom:16px;background:var(--panel)}
+.grid figure{position:relative;overflow:hidden;break-inside:avoid;margin-bottom:16px;background:var(--panel)}
+.grid figcaption{position:absolute;inset:auto 0 0 0;padding:56px 18px 18px;background:linear-gradient(to top,rgba(5,9,18,.92),rgba(5,9,18,.6) 55%,rgba(5,9,18,0));font:italic 400 21px/1.3 var(--serif);color:#F4F1E8;opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease;pointer-events:none}
+.grid figure:hover figcaption,.grid figure:focus figcaption,.grid figure:focus-within figcaption{opacity:1;transform:none}
+.grid figure:focus{outline:3px solid var(--lantern);outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){.grid figcaption{transition:none;transform:none}}
 .grid img{display:block;width:100%;height:auto}
 .about{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;padding:72px 0;border-top:2px solid var(--ink);margin-top:48px}
 .about h2{font:400 40px/1.1 var(--serif)}
@@ -50,6 +55,7 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
   <header>
     <a class="mark" href="#top">Jayadeep Sahu</a>
     <nav>
+      <a href="#best-shots">Best Shots</a>
       <a href="#small-neighbours">Small Neighbours</a>
       <a href="#in-bloom">In Bloom</a>
       <a href="#after-the-rain">After the Rain</a>
@@ -67,21 +73,35 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
       <h1>Light after dark, fields after rain.</h1>
       <p>Wildlife, landscapes and night scenes from Odisha, by Jayadeep Sahu.</p>
     </div>
-    <figure><img src="WhatsApp Image 2026-11-28 at 8.42.43 PM.jpeg" alt="JS_VISUALS___"></figure>
+    <figure><img src="IMG_0683.jpg" alt="Moon through clouds above a dark beach and glowing shoreline"></figure>
+  </section>
+
+  <section class="series best" id="best-shots">
+    <h2>Best Shots</h2>
+    <p class="note">The frames I'd show first: a few favourites from every series below.</p>
+    <div class="grid">
+      <figure tabindex="0"><img src="IMG_5523.jpg" width="1200" height="1600" alt="A magpie-robin perched on a branch, framed by blurred leaves" loading="lazy"><figcaption>Blue-black and watchful, he holds the branch like a small, quiet thought.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0529.jpg" width="1600" height="1200" alt="A rainbow under golden storm clouds above green fields" loading="lazy"><figcaption>Gold overhead, and one thin colour of hope stepping down to the trees.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_7325.jpg" width="1600" height="1066" alt="Dramatic orange and purple sunset clouds above a tree" loading="lazy"><figcaption>The sky catches fire, and the tree stands still to watch it burn.</figcaption></figure>
+      <figure tabindex="0"><img src="temple-1.jpg" width="1105" height="1423" alt="Jagannath temple domes decorated with marigold garlands under a swirling sky" loading="lazy"><figcaption>Marigold garlands drape the stone, and the sky swirls like incense.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5489.jpg" width="1200" height="1600" alt="Two palm squirrels on a wall under barbed wire" loading="lazy"><figcaption>Two small secrets traded on a wall, the barbed wire forgotten.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0854.jpg" width="1600" height="1066" alt="A tractor working a bright green paddy field" loading="lazy"><figcaption>The field drinks the rain, and the tractor draws its lines in the green.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_4331.jpg" width="1600" height="1066" alt="A pigeon on a ledge looking straight at the camera" loading="lazy"><figcaption>He looks at me the way the city looks back: steady, unbothered, a little proud.</figcaption></figure>
+    </div>
   </section>
 
   <section class="series" id="small-neighbours">
     <h2>Small Neighbours</h2>
     <p class="note">Squirrels, birds and insects, found close to home.</p>
     <div class="grid">
-      <figure><img src="IMG_5523.jpg" width="1200" height="1600" alt="A magpie-robin perched on a branch, framed by blurred leaves" loading="lazy"></figure>
-      <figure><img src="IMG_5489.jpg" width="1200" height="1600" alt="Two palm squirrels on a wall under barbed wire" loading="lazy"></figure>
-      <figure><img src="IMG_1344.jpg" width="1200" height="1600" alt="A dragonfly resting on a thin twig" loading="lazy"></figure>
-      <figure><img src="IMG_4331.jpg" width="1600" height="1066" alt="A pigeon on a ledge looking straight at the camera" loading="lazy"></figure>
-      <figure><img src="IMG_3511.jpg" width="1290" height="1264" alt="Four white geese swimming on dark water" loading="lazy"></figure>
-      <figure><img src="IMG_5488.jpg" width="1200" height="1600" alt="A palm squirrel climbing down a tree trunk" loading="lazy"></figure>
-      <figure><img src="IMG_4330.jpg" width="1600" height="1066" alt="A pigeon with wings and tail fanned out" loading="lazy"></figure>
-      <figure><img src="IMG_0899.jpg" width="1600" height="1067" alt="A brown butterfly on a green stem against black" loading="lazy"></figure>
+      <figure tabindex="0"><img src="IMG_5523.jpg" width="1200" height="1600" alt="A magpie-robin perched on a branch, framed by blurred leaves" loading="lazy"><figcaption>Blue-black and watchful, he holds the branch like a small, quiet thought.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5489.jpg" width="1200" height="1600" alt="Two palm squirrels on a wall under barbed wire" loading="lazy"><figcaption>Two small secrets traded on a wall, the barbed wire forgotten.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_1344.jpg" width="1200" height="1600" alt="A dragonfly resting on a thin twig" loading="lazy"><figcaption>Wings of glass, a tiny stillness balanced on a thread of green.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_4331.jpg" width="1600" height="1066" alt="A pigeon on a ledge looking straight at the camera" loading="lazy"><figcaption>He looks at me the way the city looks back: steady, unbothered, a little proud.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_3511.jpg" width="1290" height="1264" alt="Four white geese swimming on dark water" loading="lazy"><figcaption>Four white thoughts drifting together across the dark water.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5488.jpg" width="1200" height="1600" alt="A palm squirrel climbing down a tree trunk" loading="lazy"><figcaption>Head first into the day, the old tree holding her steady.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_4330.jpg" width="1600" height="1066" alt="A pigeon with wings and tail fanned out" loading="lazy"><figcaption>A small dance on a red ledge, feathers fanned like a curtain going up.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0899.jpg" width="1600" height="1067" alt="A brown butterfly on a green stem against black" loading="lazy"><figcaption>Folded in amber, resting on the night&#x27;s black page.</figcaption></figure>
     </div>
   </section>
 
@@ -89,14 +109,14 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     <h2>In Bloom</h2>
     <p class="note">Roses, wildflowers and garden blooms.</p>
     <div class="grid">
-      <figure><img src="IMG_1267.jpg" width="1600" height="1066" alt="A deep red rose in soft focus" loading="lazy"></figure>
-      <figure><img src="IMG_0148.jpg" width="1203" height="1600" alt="A pale yellow rose bud among blurred leaves" loading="lazy"></figure>
-      <figure><img src="IMG_1376.jpg" width="1172" height="1550" alt="A yellow cosmos flower in evening light" loading="lazy"></figure>
-      <figure><img src="IMG_6511.jpg" width="1200" height="1600" alt="A kans grass plume above a green quarry lake" loading="lazy"></figure>
-      <figure><img src="IMG_2454.jpg" width="1600" height="1066" alt="A ruffled white flower among green leaves" loading="lazy"></figure>
-      <figure><img src="IMG_2427.jpg" width="1600" height="1066" alt="A white periwinkle flower with a purple one behind" loading="lazy"></figure>
-      <figure><img src="IMG_2453.jpg" width="1600" height="1173" alt="White oleander flowers against a blue sky" loading="lazy"></figure>
-      <figure><img src="IMG_1257.jpg" width="1600" height="1066" alt="A red rosebud on a long stem" loading="lazy"></figure>
+      <figure tabindex="0"><img src="IMG_1267.jpg" width="1600" height="1066" alt="A deep red rose in soft focus" loading="lazy"><figcaption>Velvet and slow, a red that hasn&#x27;t finished unfolding.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0148.jpg" width="1203" height="1600" alt="A pale yellow rose bud among blurred leaves" loading="lazy"><figcaption>A pale rose holding the last of the light inside its petals.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_1376.jpg" width="1172" height="1550" alt="A yellow cosmos flower in evening light" loading="lazy"><figcaption>Yellow as the hour just before the sun lets go.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6511.jpg" width="1200" height="1600" alt="A kans grass plume above a green quarry lake" loading="lazy"><figcaption>White plumes lean toward the water, as if the wind were writing.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_2454.jpg" width="1600" height="1066" alt="A ruffled white flower among green leaves" loading="lazy"><figcaption>Ruffled petals, soft as breath on a cold window.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_2427.jpg" width="1600" height="1066" alt="A white periwinkle flower with a purple one behind" loading="lazy"><figcaption>Five white petals around one small gold secret.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_2453.jpg" width="1600" height="1173" alt="White oleander flowers against a blue sky" loading="lazy"><figcaption>Two white blooms lean into the blue, listening.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_1257.jpg" width="1600" height="1066" alt="A red rosebud on a long stem" loading="lazy"><figcaption>Standing tall on a thin green stem, a red that dares the grey.</figcaption></figure>
     </div>
   </section>
 
@@ -104,12 +124,12 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     <h2>After the Rain</h2>
     <p class="note">Flooded paddies, tractors and open land across Odisha.</p>
     <div class="grid">
-      <figure><img src="IMG_0854.jpg" width="1600" height="1066" alt="A tractor working a bright green paddy field" loading="lazy"></figure>
-      <figure><img src="IMG_0852.jpg" width="1600" height="1066" alt="A tractor ploughing a flooded field at dusk, seen through leaves" loading="lazy"></figure>
-      <figure><img src="IMG_4714.jpg" width="1600" height="1066" alt="Farmers at work across wide green paddy fields" loading="lazy"></figure>
-      <figure><img src="IMG_0487.jpg" width="1600" height="1066" alt="Misty paddy fields with large trees on the horizon" loading="lazy"></figure>
-      <figure><img src="IMG_0551.jpg" width="1600" height="1066" alt="Egrets flying over paddy fields in the rain" loading="lazy"></figure>
-      <figure><img src="IMG_0857.jpg" width="1600" height="1066" alt="Paddy fields seen through a gap in the trees" loading="lazy"></figure>
+      <figure tabindex="0"><img src="IMG_0854.jpg" width="1600" height="1066" alt="A tractor working a bright green paddy field" loading="lazy"><figcaption>The field drinks the rain, and the tractor draws its lines in the green.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0852.jpg" width="1600" height="1066" alt="A tractor ploughing a flooded field at dusk, seen through leaves" loading="lazy"><figcaption>Through the leaves, a slow rumble ploughing the dusk into the mud.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_4714.jpg" width="1600" height="1066" alt="Farmers at work across wide green paddy fields" loading="lazy"><figcaption>Small figures walk the wide green, and the whole sky bends to listen.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0487.jpg" width="1600" height="1066" alt="Misty paddy fields with large trees on the horizon" loading="lazy"><figcaption>Mist folds the fields into the trees, and the morning forgets to hurry.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0551.jpg" width="1600" height="1066" alt="Egrets flying over paddy fields in the rain" loading="lazy"><figcaption>White wings cross the grey, reading the rain like a line of verse.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0857.jpg" width="1600" height="1066" alt="Paddy fields seen through a gap in the trees" loading="lazy"><figcaption>A window of green between the branches, and the world waiting beyond it.</figcaption></figure>
     </div>
   </section>
 
@@ -117,17 +137,17 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     <h2>Sky Stories</h2>
     <p class="note">Storms, rainbows and big clouds.</p>
     <div class="grid">
-      <figure><img src="IMG_0529.jpg" width="1600" height="1200" alt="A rainbow under golden storm clouds above green fields" loading="lazy"></figure>
-      <figure><img src="IMG_5340.jpg" width="1284" height="856" alt="A full rainbow over a building in open fields" loading="lazy"></figure>
-      <figure><img src="IMG_6020.jpg" width="1600" height="1066" alt="Storm clouds over a bridge and green fields" loading="lazy"></figure>
-      <figure><img src="IMG_6017.jpg" width="1600" height="1200" alt="Blue sky and clouds above a river seen from a bridge" loading="lazy"></figure>
-      <figure><img src="IMG_5463.jpg" width="1600" height="1200" alt="A pink rainbow arching through soft evening clouds" loading="lazy"></figure>
-      <figure><img src="IMG_5610.jpg" width="1600" height="1066" alt="Bright cumulus clouds against a deep blue sky" loading="lazy"></figure>
-      <figure><img src="IMG_5613.jpg" width="1600" height="1066" alt="Dark and white clouds with patches of blue" loading="lazy"></figure>
-      <figure><img src="IMG_6377.jpg" width="1200" height="1600" alt="Black and white street lamps against billowing clouds" loading="lazy"></figure>
-      <figure><img src="IMG_3085.jpg" width="1600" height="1066" alt="Tree branches against heavy grey clouds" loading="lazy"></figure>
-      <figure><img src="IMG_6066.jpg" width="1600" height="1066" alt="Clouds and low sun over a flyover" loading="lazy"></figure>
-      <figure><img src="IMG_5336.jpg" width="1366" height="911" alt="A rainbow arching over a building and trees" loading="lazy"></figure>
+      <figure tabindex="0"><img src="IMG_0529.jpg" width="1600" height="1200" alt="A rainbow under golden storm clouds above green fields" loading="lazy"><figcaption>Gold overhead, and one thin colour of hope stepping down to the trees.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5340.jpg" width="1284" height="856" alt="A full rainbow over a building in open fields" loading="lazy"><figcaption>A rainbow draws its arc over the old house, as if blessing the roof.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6020.jpg" width="1600" height="1066" alt="Storm clouds over a bridge and green fields" loading="lazy"><figcaption>The road runs toward the storm, and the storm doesn&#x27;t mind.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6017.jpg" width="1600" height="1200" alt="Blue sky and clouds above a river seen from a bridge" loading="lazy"><figcaption>The river slips under the bridge, carrying a piece of blue.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5463.jpg" width="1600" height="1200" alt="A pink rainbow arching through soft evening clouds" loading="lazy"><figcaption>Soft as a whisper, a rainbow blushes through the evening clouds.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5610.jpg" width="1600" height="1066" alt="Bright cumulus clouds against a deep blue sky" loading="lazy"><figcaption>Clouds piled high like laughter that forgot to end.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5613.jpg" width="1600" height="1066" alt="Dark and white clouds with patches of blue" loading="lazy"><figcaption>Light and shadow wrestle in the sky, and blue slips through the cracks.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6377.jpg" width="1200" height="1600" alt="Black and white street lamps against billowing clouds" loading="lazy"><figcaption>Two lamps lean out of the clouds, waiting for a night that isn&#x27;t here yet.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_3085.jpg" width="1600" height="1066" alt="Tree branches against heavy grey clouds" loading="lazy"><figcaption>Leaves lace the storm&#x27;s edge, a green hand against the grey.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6066.jpg" width="1600" height="1066" alt="Clouds and low sun over a flyover" loading="lazy"><figcaption>The sun slips behind the tower, and the flyover glows like a held breath.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5336.jpg" width="1366" height="911" alt="A rainbow arching over a building and trees" loading="lazy"><figcaption>After the rain, the sky remembers its colours.</figcaption></figure>
     </div>
   </section>
 
@@ -135,20 +155,20 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     <h2>Golden Hour</h2>
     <p class="note">Sunsets, river light and the colours before dark.</p>
     <div class="grid">
-      <figure><img src="IMG_7325.jpg" width="1600" height="1066" alt="Dramatic orange and purple sunset clouds above a tree" loading="lazy"></figure>
-      <figure><img src="IMG_0444.jpg" width="1600" height="1066" alt="Orange sunset sky reflected in water beside a bridge" loading="lazy"></figure>
-      <figure><img src="IMG_6351.jpg" width="1600" height="1200" alt="Glowing orange sunset clouds over a flooded river" loading="lazy"></figure>
-      <figure><img src="IMG_0531.jpg" width="1600" height="1066" alt="The sun setting over a long bridge under golden clouds" loading="lazy"></figure>
-      <figure><img src="IMG_0756.jpg" width="900" height="1600" alt="Street lamps lining a seafront promenade at sunset, with a crow in flight" loading="lazy"></figure>
-      <figure><img src="IMG_0745.jpg" width="900" height="1600" alt="Waves washing onto a beach at sunset" loading="lazy"></figure>
-      <figure><img src="IMG_3199.jpg" width="1200" height="1600" alt="The sun low over rocks and waves in the surf" loading="lazy"></figure>
-      <figure><img src="IMG_1414.jpg" width="1066" height="1600" alt="The sun setting behind leaves above a green field" loading="lazy"></figure>
-      <figure><img src="IMG_6338.jpg" width="1200" height="1600" alt="Orange sunset on a river under a dark sky" loading="lazy"></figure>
-      <figure><img src="IMG_5599.jpg" width="1600" height="1066" alt="Orange and blue sunset sky above palm trees" loading="lazy"></figure>
-      <figure><img src="IMG_7030.jpg" width="1600" height="1066" alt="Dusk on the beach with an orange horizon" loading="lazy"></figure>
-      <figure><img src="IMG_4576.jpg" width="1200" height="1600" alt="Tree silhouettes against a yellow and blue sunset above city buildings" loading="lazy"></figure>
-      <figure><img src="IMG_5466.jpg" width="1600" height="1067" alt="Orange and blue sunset sky above a bus terminal" loading="lazy"></figure>
-      <figure><img src="IMG_5465.jpg" width="1600" height="1067" alt="Blue and pink dusk sky over a flyover with street lights" loading="lazy"></figure>
+      <figure tabindex="0"><img src="IMG_7325.jpg" width="1600" height="1066" alt="Dramatic orange and purple sunset clouds above a tree" loading="lazy"><figcaption>The sky catches fire, and the tree stands still to watch it burn.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0444.jpg" width="1600" height="1066" alt="Orange sunset sky reflected in water beside a bridge" loading="lazy"><figcaption>Orange pours across the water, and the bridge holds its breath.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6351.jpg" width="1600" height="1200" alt="Glowing orange sunset clouds over a flooded river" loading="lazy"><figcaption>The river carries the sunset downstream, one flame at a time.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0531.jpg" width="1600" height="1066" alt="The sun setting over a long bridge under golden clouds" loading="lazy"><figcaption>The day walks across the bridge and leaves its gold behind.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0756.jpg" width="900" height="1600" alt="Street lamps lining a seafront promenade at sunset, with a crow in flight" loading="lazy"><figcaption>Lamp after lamp, the shore road leads the evening home.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0745.jpg" width="900" height="1600" alt="Waves washing onto a beach at sunset" loading="lazy"><figcaption>The sea folds itself into white lace at the end of the day.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_3199.jpg" width="1200" height="1600" alt="The sun low over rocks and waves in the surf" loading="lazy"><figcaption>The sun sinks low, and the waves break around it like soft applause.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_1414.jpg" width="1066" height="1600" alt="The sun setting behind leaves above a green field" loading="lazy"><figcaption>The sun hides in the leaves, a coin in a green hand.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_6338.jpg" width="1200" height="1600" alt="Orange sunset on a river under a dark sky" loading="lazy"><figcaption>Fire on the river, then the long quiet of the dark.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5599.jpg" width="1600" height="1066" alt="Orange and blue sunset sky above palm trees" loading="lazy"><figcaption>Palms hold up a sky of orange and blue, a lantern for the dusk.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_7030.jpg" width="1600" height="1066" alt="Dusk on the beach with an orange horizon" loading="lazy"><figcaption>People wade in the last light as the horizon burns low.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_4576.jpg" width="1200" height="1600" alt="Tree silhouettes against a yellow and blue sunset above city buildings" loading="lazy"><figcaption>Between the trees and the towers, the city exhales in gold.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5466.jpg" width="1600" height="1067" alt="Orange and blue sunset sky above a bus terminal" loading="lazy"><figcaption>The station&#x27;s lights come on, and the sky answers in orange.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5465.jpg" width="1600" height="1067" alt="Blue and pink dusk sky over a flyover with street lights" loading="lazy"><figcaption>Dusk drifts over the road, pink on blue, the lamps blinking awake.</figcaption></figure>
     </div>
   </section>
 
@@ -156,15 +176,15 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     <h2>After Dark</h2>
     <p class="note">Moonlight, fire and festival lights.</p>
     <div class="grid">
-      <figure><img src="IMG_0683.jpg" width="1200" height="1600" alt="Moon through clouds above a dark beach and glowing shoreline" loading="lazy"></figure>
-      <figure><img src="IMG_0663.jpg" width="1200" height="1600" alt="Moonlit clouds over dark waves on a night beach" loading="lazy"></figure>
-      <figure><img src="full-moon.jpg" width="1600" height="1067" alt="A full moon surrounded by dark clouds" loading="lazy"></figure>
-      <figure><img src="IMG_5293.jpg" width="1350" height="900" alt="A thin crescent moon seen through blurred branches" loading="lazy"></figure>
-      <figure><img src="IMG_1655.jpg" width="1200" height="1600" alt="Tall yellow flames of a campfire in the dark" loading="lazy"></figure>
-      <figure><img src="IMG_2819.jpg" width="1200" height="1600" alt="Orange embers and blue flames in a small fire" loading="lazy"></figure>
-      <figure><img src="IMG_2914.jpg" width="900" height="1600" alt="A ferris wheel lit in bright neon colours at a night fair" loading="lazy"></figure>
-      <figure><img src="IMG_0265.jpg" width="1200" height="1600" alt="A motorbike with headlights on in heavy night rain" loading="lazy"></figure>
-      <figure><img src="IMG_2717.jpg" width="900" height="1600" alt="Campus lamps and palm trees at night" loading="lazy"></figure>
+      <figure tabindex="0"><img src="IMG_0683.jpg" width="1200" height="1600" alt="Moon through clouds above a dark beach and glowing shoreline" loading="lazy"><figcaption>The moon swims through the clouds, and the sea keeps her light.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0663.jpg" width="1200" height="1600" alt="Moonlit clouds over dark waves on a night beach" loading="lazy"><figcaption>Night rolls in on green foam, with a pale moon hiding in the storm.</figcaption></figure>
+      <figure tabindex="0"><img src="full-moon.jpg" width="1600" height="1067" alt="A full moon surrounded by dark clouds" loading="lazy"><figcaption>A lone moon, ringed in cloud, keeping watch over the sleeping town.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5293.jpg" width="1350" height="900" alt="A thin crescent moon seen through blurred branches" loading="lazy"><figcaption>A thin crescent threaded through the branches, a smile the night forgot.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_1655.jpg" width="1200" height="1600" alt="Tall yellow flames of a campfire in the dark" loading="lazy"><figcaption>Flames climb the dark like quiet voices telling old stories.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_2819.jpg" width="1200" height="1600" alt="Orange embers and blue flames in a small fire" loading="lazy"><figcaption>Embers breathe, blue and orange, the last warm words of the night.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_2914.jpg" width="900" height="1600" alt="A ferris wheel lit in bright neon colours at a night fair" loading="lazy"><figcaption>Every colour spins for one night, and the wheel remembers how to dream.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_0265.jpg" width="1200" height="1600" alt="A motorbike with headlights on in heavy night rain" loading="lazy"><figcaption>Rain falls in silver threads, and the headlights answer back.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_2717.jpg" width="900" height="1600" alt="Campus lamps and palm trees at night" loading="lazy"><figcaption>The campus sleeps in lamplight, and the palms keep the night company.</figcaption></figure>
     </div>
   </section>
 
@@ -172,10 +192,10 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     <h2>Places</h2>
     <p class="note">Temples and streets.</p>
     <div class="grid">
-      <figure><img src="temple-2.jpg" width="1086" height="1448" alt="The golden-yellow flag and banners on top of the Jagannath temple spire" loading="lazy"></figure>
-      <figure><img src="temple-1.jpg" width="1105" height="1423" alt="Jagannath temple domes decorated with marigold garlands under a swirling sky" loading="lazy"></figure>
-      <figure><img src="IMG_4519.jpg" width="1200" height="1600" alt="The Gateway of India seen between taxis and a banyan tree" loading="lazy"></figure>
-      <figure><img src="IMG_5356.jpg" width="1200" height="1600" alt="A university building and yellow buses under a rippled sky" loading="lazy"></figure>
+      <figure tabindex="0"><img src="temple-2.jpg" width="1086" height="1448" alt="The golden-yellow flag and banners on top of the Jagannath temple spire" loading="lazy"><figcaption>A flag fluttering at the top of the spire, a prayer carried by the wind.</figcaption></figure>
+      <figure tabindex="0"><img src="temple-1.jpg" width="1105" height="1423" alt="Jagannath temple domes decorated with marigold garlands under a swirling sky" loading="lazy"><figcaption>Marigold garlands drape the stone, and the sky swirls like incense.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_4519.jpg" width="1200" height="1600" alt="The Gateway of India seen between taxis and a banyan tree" loading="lazy"><figcaption>Between the taxis and the banyan roots, the old gateway waits for the sea.</figcaption></figure>
+      <figure tabindex="0"><img src="IMG_5356.jpg" width="1200" height="1600" alt="A university building and yellow buses under a rippled sky" loading="lazy"><figcaption>Morning on campus, yellow buses resting under a sky of ripples.</figcaption></figure>
     </div>
   </section>
 
