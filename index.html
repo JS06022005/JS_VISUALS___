@@ -99,18 +99,23 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--tide)}
     display:none;
   }
 
-  .hero,.about{
-    grid-template-columns:1fr;
-    gap:28px;
-  }
-
   .hero{
-    padding-top:24px;
-  }
-
-  .hero figure{
-    aspect-ratio:4/3;
-  }
+  display:grid;
+  grid-template-columns:1.15fr 1fr;
+  gap:48px;
+  align-items:center;
+  padding:48px 0 72px;
+}
+.hero > div{
+  grid-column:2;
+  grid-row:1;
+}
+.hero figure{
+  grid-column:1;
+  grid-row:1;
+  aspect-ratio:4/5;
+  background:var(--panel);
+}
 }
 </style>
 </head>
