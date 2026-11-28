@@ -31,12 +31,28 @@ header{
   gap:8px 24px;
   margin:0 -12px;
   padding:14px 16px;
-  border:1px solid rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.25);
   border-radius:18px;
-  background:rgba(0,0,0,.58);
-  -webkit-backdrop-filter:blur(20px) saturate(180%);
-  backdrop-filter:blur(20px) saturate(180%);
-  box-shadow:0 8px 32px rgba(0,0,0,.28);
+  background:rgba(255,255,255,.08);
+  -webkit-backdrop-filter:blur(30px) saturate(200%);
+  backdrop-filter:blur(30px) saturate(200%);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,.2),
+    inset 0 1px 0 rgba(255,255,255,.2);
+}
+
+header::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:linear-gradient(
+    135deg,
+    rgba(255,255,255,.12),
+    transparent 45%,
+    rgba(255,255,255,.03)
+  );
+  pointer-events:none;
 }
 
 section[id]{
